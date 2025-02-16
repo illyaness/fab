@@ -13,7 +13,12 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
-} as Partial<
+  // New grave and burial related icons
+  'location.fill': 'deceased', // For graves (looks like a gravestone)
+  'mappin.circle.fill': 'location-on', // For burial locations
+  'map.fill': 'map', // For maps
+  'magnifyingglass': 'search', // For search functionality
+} as unknown as Partial<
   Record<
     import('expo-symbols').SymbolViewProps['name'],
     React.ComponentProps<typeof MaterialIcons>['name']
