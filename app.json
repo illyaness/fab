@@ -10,9 +10,12 @@
     "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
+      "config": {
+      "usesNonExemptEncryption": false
+    },
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "This app needs access to location to help you find burial locations.",
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": "NO"
       },
       "bundleIdentifier": "com.geojrk.FABFG"
     },
@@ -22,7 +25,7 @@
         "ACCESS_COARSE_LOCATION"
       ],
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "foregroundImage": "./assets/images/icon.png",
         "backgroundColor": "#ffffff"
       },
       "package": "com.geojrk.FABFG"
@@ -30,7 +33,7 @@
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/icon.png"
     },
     "plugins": [
       "expo-router",
