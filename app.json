@@ -11,8 +11,8 @@
     "ios": {
       "supportsTablet": true,
       "config": {
-      "usesNonExemptEncryption": false
-    },
+        "usesNonExemptEncryption": false
+      },
       "infoPlist": {
         "NSLocationWhenInUseUsageDescription": "This app needs access to location to help you find burial locations.",
         "ITSAppUsesNonExemptEncryption": "NO"
@@ -55,14 +55,11 @@
         "origin": false
       },
       "eas": {
-        "projectId": "ae1bbf01-ed8e-48bc-b7cb-556c9ac3efaf"
+        "projectId": "0b0e7b72-85db-4ec3-8e1d-002148b01ea5"
       }
     },
     "runtimeVersion": {
       "policy": "appVersion"
-    },
-    "updates": {
-      "url": "https://u.expo.dev/ae1bbf01-ed8e-48bc-b7cb-556c9ac3efaf"
     }
   }
 }
