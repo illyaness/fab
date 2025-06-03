@@ -26,7 +26,7 @@ export default function TabLayout() {
         }),
       }}>
       <Tabs.Screen
-        name="FG"
+        name="TF"
         options={{
           title: 'Search Tours',
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="magnifyingglass" color={color} />,

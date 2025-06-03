@@ -5,7 +5,7 @@ import { ThemedView } from '@/components/ThemedView';
 import { useState } from 'react';
 import { useEffect } from 'react';
 
-export default function GraveFinderNative() {
+export default function TourFinderNative() {
     const [hasLocationPermission, setHasLocationPermission] = useState(false);
 
     useEffect(() => {
