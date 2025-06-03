@@ -28,8 +28,8 @@ export default function TabLayout() {
       <Tabs.Screen
         name="FG"
         options={{
-          title: 'Grave Finder',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="rectangle.fill" color={color} />,
+          title: 'Search Tours',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="magnifyingglass" color={color} />,
         }}
       />
       <Tabs.Screen

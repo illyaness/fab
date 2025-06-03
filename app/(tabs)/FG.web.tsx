@@ -21,7 +21,7 @@ export default function GraveFinderWeb() {
   return (
     <ThemedView style={styles.container}>
       <iframe
-        src="https://www.albany.edu/arce/Grave_Finder"
+        src="https://www.albany.edu/arce/tours.html"
         style={{
           width: '100%',
           height: '100%',

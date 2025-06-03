@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "FABFG",
-    "slug": "FABFG",
+    "slug": "fabfg",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -55,14 +55,12 @@
         "origin": false
       },
       "eas": {
-        "projectId": "ae1bbf01-ed8e-48bc-b7cb-556c9ac3efaf"
+        "projectId": "9d1e7217-a08c-4d23-b4b7-8070833ce2f6"
       }
     },
-    "runtimeVersion": {
-      "policy": "appVersion"
-    },
+    "runtimeVersion": "1.0.0",
     "updates": {
-      "url": "https://u.expo.dev/ae1bbf01-ed8e-48bc-b7cb-556c9ac3efaf"
+      "url": "https://u.expo.dev/9d1e7217-a08c-4d23-b4b7-8070833ce2f6"
     }
   }
 }

@@ -17,7 +17,7 @@ export default function GraveFinderNative() {
   return (
     <ThemedView style={styles.container}>
       <WebView 
-        source={{ uri: 'https://www.albany.edu/arce/Grave_Finder' }}
+        source={{ uri: 'https://www.albany.edu/arce/tours.html' }}
         style={styles.webview}
       />
     </ThemedView>
