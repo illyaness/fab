@@ -2,7 +2,7 @@ import { StyleSheet } from 'react-native';
 import { useEffect, useState } from 'react';
 import { ThemedView } from '@/components/ThemedView';
 
-export default function GraveFinderWeb() {
+export default function TourFinderWeb() {
   const [hasGeolocationPermission, setHasGeolocationPermission] = useState(false);
 
   useEffect(() => {
@@ -21,13 +21,13 @@ export default function GraveFinderWeb() {
   return (
     <ThemedView style={styles.container}>
       <iframe
-        src="https://www.albany.edu/arce/Grave_Finder"
+        src="https://www.albany.edu/arce/tours.html"
         style={{
           width: '100%',
           height: '100%',
           border: 'none',
         }}
-        title="Grave Finder"
+        title="Tour Finder"
         allow="geolocation"
       />
     </ThemedView>

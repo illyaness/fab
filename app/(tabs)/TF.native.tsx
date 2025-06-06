@@ -5,7 +5,7 @@ import { ThemedView } from '@/components/ThemedView';
 import { useState } from 'react';
 import { useEffect } from 'react';
 
-export default function GraveFinderNative() {
+export default function TourFinderNative() {
     const [hasLocationPermission, setHasLocationPermission] = useState(false);
 
     useEffect(() => {
@@ -17,7 +17,7 @@ export default function GraveFinderNative() {
   return (
     <ThemedView style={styles.container}>
       <WebView 
-        source={{ uri: 'https://www.albany.edu/arce/Grave_Finder' }}
+        source={{ uri: 'https://www.albany.edu/arce/tours.html' }}
         style={styles.webview}
       />
     </ThemedView>
