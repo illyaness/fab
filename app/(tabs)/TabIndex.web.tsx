@@ -1,28 +1,12 @@
-import { StyleSheet } from 'react-native';
-import { ThemedView } from '@/components/ThemedView';
-import { ThemedText } from '@/components/ThemedText';
+import HostedExperience from '@/components/HostedExperience';
+import { APP_URLS } from '@/constants/AppUrls';
 
 export default function TabIndexWeb() {
   return (
-    <ThemedView style={styles.container}>
-    <iframe
-      src="https://www.albany.edu/arce/Locate_Burials&Graves.html"
-      style={{
-        width: '100%',
-        height: '100%',
-        border: 'none',
-      }}
-      title="Burial Finder"
+    <HostedExperience
+      url={APP_URLS.home}
+      title="Albany Rural Cemetery"
+      allowGeolocation
     />
-  </ThemedView>
-);
+  );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-}); 
-

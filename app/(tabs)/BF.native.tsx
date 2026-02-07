@@ -1,37 +1,11 @@
-import { StyleSheet } from 'react-native';
-import { WebView } from 'react-native-webview';
-import { useEffect, useState } from 'react';
-import * as Location from 'expo-location';
-
-import { ThemedView } from '@/components/ThemedView';
+import HostedExperience from '@/components/HostedExperience';
+import { APP_URLS } from '@/constants/AppUrls';
 
 export default function BurialFinderNative() {
-  const [hasLocationPermission, setHasLocationPermission] = useState(false);
-
-  useEffect(() => {
-    (async () => {
-      const { status } = await Location.requestForegroundPermissionsAsync();
-      setHasLocationPermission(status === 'granted');
-    })();
-  }, []);
-
   return (
-    <ThemedView style={styles.container}>
-      <WebView 
-        source={{ uri: 'https://www.albany.edu/arce/Burial_Locator/' }}
-        style={styles.webview}
-        geolocationEnabled={true}
-        onShouldStartLoadWithRequest={() => true}
-      />
-    </ThemedView>
+    <HostedExperience
+      url={APP_URLS.burials}
+      allowGeolocation
+    />
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-  webview: {
-    flex: 1,
-  },
-});

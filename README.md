@@ -1,34 +1,63 @@
-# Welcome to the ARCE app 👋
+# Albany Grave Finder Companion (`FABFG`)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Expo app that provides native/web tab wrappers for the Albany Rural Cemetery Burial Finder PWA.
 
-## Get started
+## Modernization status
 
-1. Install dependencies
+- Bun-ready lockfile + package metadata (`bun.lock`, `packageManager`)
+- Shared hosted experience components remove duplicate iframe/webview code
+- Centralized URL routing in `constants/AppUrls.ts`
 
-   ```zsh
-   npx expo install --fix -- --legacy-peer-deps
-   ```
+## Routing model
 
-2. Start the app
+Configured in `constants/AppUrls.ts`.
 
-   ```bash
-    npx expo start
-   ```
+Default base URL:
 
-In the output, you'll find options to open the app in a
+- `https://lasarsojackson.github.io/fab/`
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Deep links used:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- Home: base URL
+- Burial Locator tab: `?view=burials`
+- Tour Finder tab: `?view=tours`
 
-## Learn more
+Override base URL with env variable:
 
-To learn more about developing your project with Expo, look at the following resources:
+- `EXPO_PUBLIC_PWA_URL`
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Shared hosted components
 
+- `components/HostedExperience.web.tsx`
+- `components/HostedExperience.native.tsx`
+
+## Prerequisites
+
+- Bun `>= 1.3`
+- Node `>= 20` (see `.nvmrc`)
+
+## Install
+
+```bash
+bun install
+```
+
+npm fallback:
+
+```bash
+npm install
+```
+
+## Run
+
+```bash
+bun run start:bun
+```
+
+Platform shortcuts:
+
+```bash
+bun run web:bun
+bun run ios:bun
+bun run android:bun
+```

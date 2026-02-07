@@ -4,11 +4,16 @@
   "version": "1.0.0",
   "scripts": {
     "start": "expo start",
+    "start:bun": "bunx expo start",
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo start --android",
+    "android:bun": "bunx expo start --android",
     "ios": "expo start --ios",
+    "ios:bun": "bunx expo start --ios",
     "web": "expo start --web",
+    "web:bun": "bunx expo start --web",
     "test": "jest --watchAll",
+    "test:bun": "bunx jest --watchAll",
     "lint": "expo lint"
   },
   "jest": {
@@ -48,10 +53,17 @@
     "@types/jest": "^29.5.12",
     "@types/react": "~18.3.12",
     "@types/react-test-renderer": "^18.3.0",
+    "eslint": "^8.57.0",
+    "eslint-config-expo": "~8.0.1",
     "jest": "^29.2.1",
     "jest-expo": "~52.0.6",
     "react-test-renderer": "18.3.1",
     "typescript": "^5.3.3"
   },
-  "private": true
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0",
+    "bun": ">=1.3.0"
+  },
+  "packageManager": "bun@1.3.8"
 }

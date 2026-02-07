@@ -1,31 +1,11 @@
-import { StyleSheet } from 'react-native';
-import { WebView } from 'react-native-webview';
-import { ThemedView } from '@/components/ThemedView';
+import HostedExperience from '@/components/HostedExperience';
+import { APP_URLS } from '@/constants/AppUrls';
 
 export default function TabIndexNative() {
   return (
-    <ThemedView style={styles.container}>
-      <WebView 
-        source={{ uri: 'https://www.albany.edu/arce/' }}
-        style={styles.webview}
-        javaScriptEnabled={true}
-        domStorageEnabled={true}
-        startInLoadingState={true}
-        scalesPageToFit={true}
-      />
-    </ThemedView>
+    <HostedExperience
+      url={APP_URLS.home}
+      allowGeolocation
+    />
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    width: '100%',
-    height: '100%',
-  },
-  webview: {
-    flex: 1,
-    width: '100%',
-    height: '100%',
-  },
-}); 
