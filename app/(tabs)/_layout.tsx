@@ -22,6 +22,11 @@ export default function TabLayout() {
           ios: {
             position: 'absolute',
           },
+          web: {
+            minHeight: 52,
+            paddingTop: 6,
+            paddingBottom: 'max(10px, env(safe-area-inset-bottom, 0px))',
+          },
           default: {},
         }),
       }}>

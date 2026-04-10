@@ -11,13 +11,21 @@ export default function HostedExperienceWeb({
   title = 'Hosted Experience',
   allowGeolocation = false,
 }: HostedExperienceWebProps) {
+  const allow = allowGeolocation ? 'geolocation; fullscreen' : 'fullscreen';
+
   return (
-    <ThemedView style={{ flex: 1 }}>
+    <ThemedView style={{ flex: 1, minHeight: 0, minWidth: 0 }}>
       <iframe
         src={url}
-        style={{ width: '100%', height: '100%', border: 0 }}
+        style={{
+          width: '100%',
+          height: '100%',
+          border: 0,
+          display: 'block',
+          touchAction: 'auto',
+        }}
         title={title}
-        allow={allowGeolocation ? 'geolocation' : undefined}
+        allow={allow}
       />
     </ThemedView>
   );

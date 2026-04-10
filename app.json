@@ -33,7 +33,16 @@
     "web": {
       "bundler": "metro",
       "output": "static",
-      "favicon": "./assets/images/icon.png"
+      "favicon": "./assets/images/icon.png",
+      "name": "Albany Grave Finder",
+      "shortName": "Grave Finder",
+      "description": "Web shell for Albany Rural Cemetery burial search, tours, and maps.",
+      "themeColor": "#0a7ea4",
+      "backgroundColor": "#ffffff",
+      "display": "standalone",
+      "startUrl": "./",
+      "scope": "./",
+      "preferRelatedApplications": false
     },
     "plugins": [
       "expo-router",
